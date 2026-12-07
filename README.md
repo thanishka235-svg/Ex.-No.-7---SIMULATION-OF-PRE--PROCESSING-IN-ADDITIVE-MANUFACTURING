@@ -38,6 +38,7 @@
 ### ●	If the user follows an incorrect sequence then a pop-up will appear on the screen showing the name of the process to be selected.
 
 
+<img width="763" height="627" alt="Screenshot 2026-12-07 174718" src="https://github.com/user-attachments/assets/158fbfdd-2d70-4214-8fbc-acb02b2174c1" />
 
 
 
